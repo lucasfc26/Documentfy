@@ -1,0 +1,59 @@
+CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE DESENVOLVIMENTO DE SOFTWARE
+
+CONTRATANTE:
+Nome: {{nome_contratante}}
+CPF/CNPJ: {{documento_contratante}}
+Endereço: {{endereco_contratante}}
+
+CONTRATADO:
+Nome: {{nome_contratado}}
+CPF/CNPJ: {{documento_contratado}}
+Endereço: {{endereco_contratado}}
+
+As partes acima identificadas resolvem firmar o presente contrato de prestação de serviços, que se regerá pelas cláusulas seguintes:
+
+CLÁUSULA 1 – OBJETO
+O presente contrato tem como objeto o desenvolvimento do sistema {{nome_projeto}}, que consiste em:
+{{descricao_projeto}}
+
+CLÁUSULA 2 – PRAZO
+O prazo para execução dos serviços será de {{prazo}} dias, com início em {{data_inicio}} e término previsto para {{data_fim}}.
+
+CLÁUSULA 3 – VALOR E FORMA DE PAGAMENTO
+O valor total dos serviços será de R$ {{valor_total}}, pagos da seguinte forma:
+{{forma_pagamento}}
+
+CLÁUSULA 4 – OBRIGAÇÕES DO CONTRATADO
+O contratado se compromete a:
+- Desenvolver o sistema conforme especificações acordadas;
+- Corrigir eventuais erros durante o período de {{prazo_suporte}} dias após a entrega;
+- Manter sigilo sobre informações do contratante.
+
+CLÁUSULA 5 – OBRIGAÇÕES DO CONTRATANTE
+O contratante se compromete a:
+- Fornecer todas as informações necessárias para o desenvolvimento;
+- Efetuar os pagamentos nas datas acordadas;
+- Validar entregas em tempo hábil.
+
+CLÁUSULA 6 – DIREITOS AUTORAIS
+Após a quitação total, os direitos de uso do sistema serão transferidos ao contratante.
+(O código fonte {{condicao_codigo}})
+
+CLÁUSULA 7 – RESCISÃO
+Este contrato poderá ser rescindido por qualquer uma das partes mediante aviso prévio de {{dias_rescisao}} dias.
+
+CLÁUSULA 8 – MULTA
+Em caso de descumprimento, será aplicada multa de {{percentual_multa}}% sobre o valor total do contrato.
+
+CLÁUSULA 9 – FORO
+Fica eleito o foro da comarca de {{cidade_foro}} para dirimir quaisquer dúvidas oriundas deste contrato.
+
+E por estarem de acordo, assinam o presente contrato.
+
+{{cidade}}, {{data_atual}}
+
+_________________________
+CONTRATANTE
+
+_________________________
+CONTRATADO

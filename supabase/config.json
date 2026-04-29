@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "projects": {
+    "default": {
+      "db": {
+        "seed_file": "supabase/seed.sql"
+      }
+    }
+  }
+}

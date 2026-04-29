@@ -1,0 +1,306 @@
+{
+  "contrato": {
+    "metadata": {
+      "titulo": "CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE DESENVOLVIMENTO DE SOFTWARE SOB DEMANDA",
+      "versao": "3.0",
+      "idioma": "pt-BR",
+      "lei_aplicavel": "Lei nº 10.406/2002 (Código Civil Brasileiro) e Lei nº 9.609/1998 (Lei de Software)",
+      "data_criacao": "{{data_criacao}}",
+      "numero_contrato": "{{numero_contrato}}"
+    },
+
+    "partes": {
+      "contratante": {
+        "tipo_pessoa": "{{contratante_tipo_pessoa}}",
+        "nome_razao_social": "{{contratante_nome}}",
+        "cpf_cnpj": "{{contratante_cpf_cnpj}}",
+        "inscricao_estadual": "{{contratante_ie}}",
+        "endereco": {
+          "logradouro": "{{contratante_logradouro}}",
+          "numero": "{{contratante_numero}}",
+          "complemento": "{{contratante_complemento}}",
+          "bairro": "{{contratante_bairro}}",
+          "cidade": "{{contratante_cidade}}",
+          "estado": "{{contratante_estado}}",
+          "cep": "{{contratante_cep}}"
+        },
+        "email": "{{contratante_email}}",
+        "telefone": "{{contratante_telefone}}",
+        "representante_legal": "{{contratante_responsavel}}",
+        "cargo_representante": "{{contratante_cargo_responsavel}}"
+      },
+      "contratada": {
+        "tipo_pessoa": "{{contratada_tipo_pessoa}}",
+        "nome_razao_social": "{{contratada_nome}}",
+        "cpf_cnpj": "{{contratada_cpf_cnpj}}",
+        "inscricao_estadual": "{{contratada_ie}}",
+        "endereco": {
+          "logradouro": "{{contratada_logradouro}}",
+          "numero": "{{contratada_numero}}",
+          "complemento": "{{contratada_complemento}}",
+          "bairro": "{{contratada_bairro}}",
+          "cidade": "{{contratada_cidade}}",
+          "estado": "{{contratada_estado}}",
+          "cep": "{{contratada_cep}}"
+        },
+        "email": "{{contratada_email}}",
+        "telefone": "{{contratada_telefone}}",
+        "representante_legal": "{{contratada_responsavel}}",
+        "cargo_representante": "{{contratada_cargo_responsavel}}"
+      }
+    },
+
+    "clausulas": [
+      {
+        "numero": "1",
+        "titulo": "DO OBJETO",
+        "conteudo": "O presente contrato tem por objeto a prestação de serviços técnicos especializados de desenvolvimento de sistema de software sob medida, desenvolvido do zero, estruturado em módulos independentes, progressivos e interdependentes, conforme especificações técnicas descritas no Anexo I — Escopo Técnico Detalhado, que passa a integrar este instrumento como parte indissociável."
+      },
+
+      {
+        "numero": "2",
+        "titulo": "DA ESTRUTURA MODULAR E ENTREGAS",
+        "conteudo": "O desenvolvimento será executado de forma modular, com entregas parciais e progressivas. Cada módulo possui escopo, prazo e valor definidos individualmente, conforme tabela abaixo. A conclusão de cada módulo constitui marco contratual (milestone), sendo condição para início do módulo subsequente.",
+        "modulos": [
+          {
+            "id": 1,
+            "nome": "Planejamento e Arquitetura",
+            "descricao": "Levantamento técnico de requisitos, definição da arquitetura do sistema, escolha de tecnologias, modelagem de dados e documentação técnica inicial.",
+            "entregaveis": ["Documento de Requisitos", "Diagrama de Arquitetura", "Modelagem do Banco de Dados", "Cronograma detalhado"],
+            "prazo_estimado": "{{prazo_m1}}"
+          },
+          {
+            "id": 2,
+            "nome": "UI/UX — Design e Prototipagem",
+            "descricao": "Criação de identidade visual do sistema, design de interfaces, fluxos de navegação e prototipagem interativa para validação com o contratante antes do desenvolvimento.",
+            "entregaveis": ["Protótipo navegável (Figma ou similar)", "Guia de Estilo", "Mapa de navegação"],
+            "prazo_estimado": "{{prazo_m2}}"
+          },
+          {
+            "id": 3,
+            "nome": "Base do Sistema",
+            "descricao": "Configuração de infraestrutura, ambiente de desenvolvimento, staging e produção, setup de banco de dados, pipeline CI/CD e estrutura base do frontend e backend.",
+            "entregaveis": ["Repositório configurado", "Ambientes (dev/staging/prod)", "Documentação de setup"],
+            "prazo_estimado": "{{prazo_m3}}"
+          },
+          {
+            "id": 4,
+            "nome": "Usuários e Autenticação",
+            "descricao": "Implementação do sistema de cadastro, login, recuperação de senha, controle de acesso baseado em perfis (RBAC) e gestão de permissões.",
+            "entregaveis": ["Sistema de autenticação funcional", "Gestão de perfis e permissões", "Logs de acesso"],
+            "prazo_estimado": "{{prazo_m4}}"
+          },
+          {
+            "id": 5,
+            "nome": "Módulo Principal",
+            "descricao": "Desenvolvimento das funcionalidades centrais e principais regras de negócio do sistema, conforme definido no Anexo I.",
+            "entregaveis": ["Funcionalidades do core do sistema", "Testes unitários", "Documentação funcional"],
+            "prazo_estimado": "{{prazo_m5}}"
+          },
+          {
+            "id": 6,
+            "nome": "Financeiro",
+            "descricao": "Gestão financeira, emissão de cobranças, relatórios gerenciais, dashboards e módulos de análise de desempenho.",
+            "entregaveis": ["Módulo financeiro funcional", "Relatórios configuráveis", "Dashboard gerencial"],
+            "prazo_estimado": "{{prazo_m6}}"
+          },
+          {
+            "id": 7,
+            "nome": "Integrações Externas",
+            "descricao": "Conexão com APIs e serviços de terceiros previamente definidos no Anexo I. Integrações não previstas constituem escopo adicional.",
+            "entregaveis": ["Integrações funcionais documentadas", "Tratamento de erros e fallbacks"],
+            "prazo_estimado": "{{prazo_m7}}"
+          },
+          {
+            "id": 8,
+            "nome": "Deploy, QA e Entrega Final",
+            "descricao": "Testes finais de qualidade (QA), publicação em ambiente de produção, treinamento básico da equipe do contratante e entrega da documentação completa.",
+            "entregaveis": ["Sistema em produção", "Manual do usuário", "Documentação técnica final", "Sessão de treinamento"],
+            "prazo_estimado": "{{prazo_m8}}"
+          }
+        ]
+      },
+
+      {
+        "numero": "3",
+        "titulo": "DO PRAZO DE EXECUÇÃO",
+        "conteudo": "O prazo total estimado para execução completa do projeto é de {{prazo_total}}, contados a partir da data de assinatura deste contrato e do pagamento do primeiro módulo. Os prazos de cada módulo constam na Cláusula 2 e poderão ser ajustados mediante: (a) atrasos no fornecimento de informações ou aprovações pelo Contratante; (b) solicitações de alteração de escopo; (c) fatores externos de força maior. Eventuais ajustes de prazo serão formalizados por aditivo contratual ou comunicação escrita entre as partes."
+      },
+
+      {
+        "numero": "4",
+        "titulo": "DA REMUNERAÇÃO E CONDIÇÕES DE PAGAMENTO",
+        "valor_total": "{{valor_total}}",
+        "moeda": "BRL",
+        "conteudo": "O valor total do contrato é de {{valor_total}} ({{valor_total_extenso}}), pago de forma modular conforme conclusão e aceite de cada entrega, nos seguintes termos:",
+        "pagamentos": [
+          { "modulo": 1, "descricao": "Planejamento e Arquitetura", "valor": "{{valor_m1}}", "vencimento": "Na assinatura do contrato" },
+          { "modulo": 2, "descricao": "UI/UX — Design e Prototipagem", "valor": "{{valor_m2}}", "vencimento": "Na entrega do Módulo 1" },
+          { "modulo": 3, "descricao": "Base do Sistema", "valor": "{{valor_m3}}", "vencimento": "Na entrega do Módulo 2" },
+          { "modulo": 4, "descricao": "Usuários e Autenticação", "valor": "{{valor_m4}}", "vencimento": "Na entrega do Módulo 3" },
+          { "modulo": 5, "descricao": "Módulo Principal", "valor": "{{valor_m5}}", "vencimento": "Na entrega do Módulo 4" },
+          { "modulo": 6, "descricao": "Financeiro", "valor": "{{valor_m6}}", "vencimento": "Na entrega do Módulo 5" },
+          { "modulo": 7, "descricao": "Integrações Externas", "valor": "{{valor_m7}}", "vencimento": "Na entrega do Módulo 6" },
+          { "modulo": 8, "descricao": "Deploy, QA e Entrega Final", "valor": "{{valor_m8}}", "vencimento": "Na entrega do Módulo 7" }
+        ],
+        "forma_pagamento": "{{forma_pagamento}}",
+        "dados_bancarios": {
+          "banco": "{{banco}}",
+          "agencia": "{{agencia}}",
+          "conta": "{{conta}}",
+          "tipo_conta": "{{tipo_conta}}",
+          "titular": "{{titular_conta}}",
+          "chave_pix": "{{chave_pix}}"
+        },
+        "observacoes": "O não pagamento dentro do prazo de 5 dias úteis após o vencimento ensejará a suspensão dos trabalhos, sem prejuízo das penalidades previstas na Cláusula 14."
+      },
+
+      {
+        "numero": "5",
+        "titulo": "DO PROCEDIMENTO DE ACEITE",
+        "conteudo": "Após cada entrega, o Contratante terá o prazo de 5 (cinco) dias úteis para analisar o módulo entregue e: (a) emitir aceite formal por escrito (e-mail ou sistema de gestão), liberando o pagamento da parcela correspondente; (b) apontar, por escrito, as não conformidades específicas em relação ao escopo definido no Anexo I. Decorrido o prazo sem manifestação, o módulo será considerado tacitamente aceito. Não serão aceitas reclamações sobre itens fora do escopo original como justificativa para rejeição."
+      },
+
+      {
+        "numero": "6",
+        "titulo": "DAS OBRIGAÇÕES DA CONTRATADA",
+        "itens": [
+          "Executar os serviços com diligência, utilizando boas práticas de engenharia de software (clean code, versionamento, testes).",
+          "Garantir que o sistema desenvolvido funcione conforme o escopo e requisitos definidos no Anexo I.",
+          "Corrigir falhas e bugs técnicos identificados dentro do período de garantia, sem custo adicional.",
+          "Manter sigilo absoluto sobre dados, informações estratégicas e segredos de negócio do Contratante.",
+          "Utilizar softwares, frameworks e bibliotecas de código aberto ou devidamente licenciados.",
+          "Comunicar proativamente eventuais impedimentos técnicos ou atrasos previstos.",
+          "Entregar, ao final do projeto, toda a documentação técnica e o código-fonte do sistema."
+        ]
+      },
+
+      {
+        "numero": "7",
+        "titulo": "DAS OBRIGAÇÕES DO CONTRATANTE",
+        "itens": [
+          "Fornecer todas as informações, conteúdos, acessos e recursos necessários para o desenvolvimento em tempo hábil.",
+          "Designar um responsável técnico para centralizar comunicações e aprovações durante o projeto.",
+          "Responder a solicitações de aprovação, revisão e feedback dentro dos prazos estabelecidos.",
+          "Efetuar os pagamentos pontualmente nas datas acordadas, conforme Cláusula 4.",
+          "Não realizar alterações técnicas no sistema durante o desenvolvimento sem prévia autorização escrita da Contratada.",
+          "Manter backup próprio de dados e informações estratégicas sob sua responsabilidade.",
+          "Utilizar o sistema desenvolvido em conformidade com a legislação vigente, sendo o único responsável pelo uso indevido."
+        ]
+      },
+
+      {
+        "numero": "8",
+        "titulo": "DAS ALTERAÇÕES DE ESCOPO (CHANGE REQUEST)",
+        "conteudo": "Qualquer solicitação de funcionalidade, alteração ou adição não prevista no Anexo I será tratada como Change Request (CR). O procedimento será: (a) o Contratante solicita a alteração por escrito; (b) a Contratada apresenta orçamento, prazo e impacto no projeto em até 5 dias úteis; (c) mediante aprovação escrita do Contratante, formaliza-se aditivo contratual. Nenhuma alteração de escopo será iniciada sem aprovação formal. A Contratada não está obrigada a implementar CRs não aprovados."
+      },
+
+      {
+        "numero": "9",
+        "titulo": "DA PROPRIEDADE INTELECTUAL E TRANSFERÊNCIA DE TITULARIDADE",
+        "conteudo": "Após a quitação integral de todos os valores previstos neste contrato, a Contratada cederá ao Contratante os direitos patrimoniais sobre o código-fonte e sistema desenvolvido especificamente para este projeto, nos termos da Lei nº 9.609/1998. Ficam expressamente excluídos da cessão: (a) frameworks, bibliotecas e componentes de terceiros (sujeitos às suas próprias licenças); (b) metodologias, know-how e ferramentas proprietárias da Contratada; (c) componentes reutilizáveis e de uso genérico desenvolvidos previamente pela Contratada. Enquanto houver parcelas em aberto, o sistema permanece licenciado para uso do Contratante, vedada a cessão a terceiros."
+      },
+
+      {
+        "numero": "10",
+        "titulo": "DA PROTEÇÃO DE DADOS (LGPD)",
+        "conteudo": "As partes se comprometem a cumprir a Lei nº 13.709/2018 (LGPD). O Contratante será o Controlador dos dados pessoais tratados pelo sistema, e a Contratada atuará como Operadora, processando dados apenas conforme instruções do Contratante e para fins de execução deste contrato. A Contratada adotará medidas técnicas e organizacionais adequadas para proteger os dados pessoais contra acessos não autorizados, destruição, perda ou alteração acidental."
+      },
+
+      {
+        "numero": "11",
+        "titulo": "DA LIMITAÇÃO DE RESPONSABILIDADE",
+        "conteudo": "A responsabilidade total da Contratada perante o Contratante, por quaisquer danos decorrentes deste contrato, estará limitada ao valor total efetivamente pago pelo Contratante até a data do evento danoso. A Contratada não se responsabiliza por: (a) lucros cessantes, perdas indiretas ou danos consequentes; (b) uso indevido do sistema pelo Contratante ou por terceiros; (c) falhas em sistemas ou serviços de terceiros (APIs, servidores de hospedagem, etc.); (d) indisponibilidades causadas por fatores externos à infraestrutura diretamente gerenciada pela Contratada; (e) perdas de dados por ausência de backup adequado por parte do Contratante."
+      },
+
+      {
+        "numero": "12",
+        "titulo": "DA CONFIDENCIALIDADE E NÃO DIVULGAÇÃO (NDA)",
+        "conteudo": "As partes se obrigam a manter em sigilo absoluto todas as informações confidenciais trocadas no âmbito deste contrato, incluindo mas não limitado a: estratégias de negócio, dados de clientes, código-fonte, arquitetura do sistema e condições comerciais. A obrigação de confidencialidade permanece vigente por 3 (três) anos após o encerramento do contrato. São exceções: (a) informações já de domínio público; (b) divulgação por determinação judicial ou legal. A Contratada poderá mencionar o projeto em seu portfólio, salvo expressa proibição escrita do Contratante."
+      },
+
+      {
+        "numero": "13",
+        "titulo": "DA GARANTIA TÉCNICA",
+        "dias_garantia": "{{dias_garantia}}",
+        "conteudo": "A Contratada oferece garantia de {{dias_garantia}} dias corridos, contados a partir da data da entrega final (Módulo 8), para correção de bugs e falhas técnicas que comprometam o funcionamento do sistema conforme o escopo entregue. Estão excluídos da garantia: (a) alterações realizadas por terceiros ou pelo próprio Contratante no código-fonte; (b) falhas decorrentes de mau uso ou uso em desacordo com a documentação; (c) incompatibilidades com atualizações de sistemas operacionais ou de terceiros realizadas após a entrega; (d) novas funcionalidades não previstas no escopo original."
+      },
+
+      {
+        "numero": "14",
+        "titulo": "DAS PENALIDADES POR INADIMPLEMENTO",
+        "conteudo": "Em caso de atraso no pagamento pelo Contratante: multa de 2% (dois por cento) sobre o valor em atraso, acrescida de juros de mora de 1% (um por cento) ao mês, calculados pro rata die, além de correção monetária pelo IPCA. Em caso de inadimplemento reiterado (atraso superior a 15 dias), a Contratada poderá suspender os trabalhos imediatamente, sem prejuízo das demais sanções. Em caso de atraso injustificado da Contratada na entrega de módulo: multa de 1% (um por cento) ao mês sobre o valor do módulo em atraso, limitada a 10% (dez por cento) do valor total do contrato."
+      },
+
+      {
+        "numero": "15",
+        "titulo": "DA RESCISÃO CONTRATUAL",
+        "conteudo": "O presente contrato poderá ser rescindido: (a) Por qualquer das partes, mediante notificação escrita com antecedência mínima de 15 (quinze) dias; (b) De forma imediata, em caso de descumprimento grave de obrigações contratuais, após notificação e prazo de 5 dias úteis para regularização; (c) Por força maior ou caso fortuito que torne impossível a execução. Em caso de rescisão: os serviços já prestados e aceitos serão devidamente remunerados; os valores pagos por módulos não entregues serão devolvidos proporcionalmente ao trabalho não executado, descontados custos administrativos já incorridos; o código desenvolvido até a data de rescisão somente será entregue após quitação integral dos valores devidos."
+      },
+
+      {
+        "numero": "16",
+        "titulo": "DA SUBCONTRATAÇÃO",
+        "conteudo": "A Contratada poderá subcontratar parte dos serviços, desde que mantenha a responsabilidade integral perante o Contratante pela qualidade e conformidade das entregas. A subcontratação não implica vínculo direto de qualquer natureza entre o Contratante e os subcontratados."
+      },
+
+      {
+        "numero": "17",
+        "titulo": "DA INDEPENDÊNCIA DAS PARTES",
+        "conteudo": "Este contrato não estabelece relação de emprego, sociedade, representação comercial ou qualquer outro vínculo que não seja estritamente a prestação de serviços aqui descrita. Os profissionais designados pela Contratada são autônomos ou colaboradores desta, sem qualquer relação empregatícia com o Contratante."
+      },
+
+      {
+        "numero": "18",
+        "titulo": "DAS DISPOSIÇÕES GERAIS",
+        "conteudo": "Este instrumento representa o acordo integral entre as partes, substituindo quaisquer negociações ou acordos anteriores sobre o mesmo objeto. Eventuais alterações somente terão validade se formalizadas por escrito e assinadas por ambas as partes. A tolerância de uma parte em relação ao descumprimento de qualquer obrigação pela outra não implica novação ou renúncia de direitos. Caso qualquer cláusula seja declarada nula ou ineficaz, as demais permanecerão em pleno vigor."
+      },
+
+      {
+        "numero": "19",
+        "titulo": "DO FORO E RESOLUÇÃO DE CONFLITOS",
+        "conteudo": "As partes elegem o foro da Comarca de {{cidade_foro}}/{{estado_foro}} para dirimir quaisquer controvérsias oriundas deste contrato, com renúncia expressa a qualquer outro, por mais privilegiado que seja. As partes concordam em buscar, antes de qualquer ação judicial, a resolução amigável de conflitos mediante mediação ou conciliação extrajudicial, no prazo de 30 (trinta) dias a partir da notificação da parte contrária."
+      }
+    ],
+
+    "anexos": [
+      {
+        "id": "I",
+        "titulo": "Escopo Técnico Detalhado",
+        "descricao": "Descrição completa das funcionalidades, requisitos técnicos, tecnologias utilizadas e critérios de aceite para cada módulo.",
+        "conteudo": "{{anexo_i_conteudo}}"
+      },
+      {
+        "id": "II",
+        "titulo": "Cronograma de Execução",
+        "descricao": "Calendário detalhado com datas previstas de início e entrega de cada módulo.",
+        "conteudo": "{{anexo_ii_conteudo}}"
+      }
+    ],
+
+    "assinatura": {
+      "local": "{{cidade_assinatura}}/{{estado_assinatura}}",
+      "data": "{{data_assinatura}}",
+      "contratante": {
+        "nome": "{{contratante_nome}}",
+        "cpf_cnpj": "{{contratante_cpf_cnpj}}",
+        "assinatura": "{{assinatura_contratante}}"
+      },
+      "contratada": {
+        "nome": "{{contratada_nome}}",
+        "cpf_cnpj": "{{contratada_cpf_cnpj}}",
+        "assinatura": "{{assinatura_contratada}}"
+      },
+      "testemunhas": [
+        {
+          "nome": "{{testemunha1_nome}}",
+          "cpf": "{{testemunha1_cpf}}"
+        },
+        {
+          "nome": "{{testemunha2_nome}}",
+          "cpf": "{{testemunha2_cpf}}"
+        }
+      ]
+    }
+  }
+}
